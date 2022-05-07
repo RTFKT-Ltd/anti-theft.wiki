@@ -29,6 +29,5 @@ A super of the **_beforeTokenTransfer** and **_afterTokenTransfer** hooks needs 
 
 ## Things to do : 
 
-* Create a fully flexible list of parameters to make the contract fully flexible
 * Add tokenId to pastOwnershipLedger to avoid vector of attack where the user can just trade another NFT and reset the time lock
 * Change the approve flag so it can be sent back to any address (not sure about that one)
