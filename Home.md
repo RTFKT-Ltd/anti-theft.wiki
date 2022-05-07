@@ -1,5 +1,5 @@
-# The AntiTheft System
-# by Samuel Cardillo
+# The AntiTheft System 🥷
+### by Samuel Cardillo
 
 DISCLAIMER : This code is still a WORK IN PROGRESS. It has been developed for ERC-721A support for now. We are counting on the community to help us define the future of this system and see if it is something worth building on. Let's build 🛠 🌐
 
