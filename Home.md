@@ -33,3 +33,4 @@ A super of the **_beforeTokenTransfer** and **_afterTokenTransfer** hooks needs 
 
 * Add tokenId to pastOwnershipLedger to avoid vector of attack where the user can just trade another NFT and reset the time lock
 * Change the approve flag so it can be sent back to any address (not sure about that one)
+* Create a way for individually activating or not the timelock period - protection logic need be designed to avoid a potential hacker to just bypass the ATS.
